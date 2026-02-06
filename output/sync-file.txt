@@ -1,0 +1,3 @@
+today is an amaizing day 
+ i am learnig node js 
+ sync file writing 

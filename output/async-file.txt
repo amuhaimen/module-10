@@ -1,0 +1,3 @@
+this is asyn file writing 
+ i am learning node js 
+ asyn file writing is non blocking 
